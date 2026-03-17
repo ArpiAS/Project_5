@@ -1,0 +1,125 @@
+.mine {
+  text-align: center;
+  width: 380px;
+  margin: auto;
+  background: white;
+  padding-bottom: 30px;
+}
+.video_body {
+  width: 100%;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  z-index: 1;
+}
+.video_body video {
+  margin: auto;
+  width: 100%;
+  position: absolute;
+  z-index: -1;
+}
+.video_body img {
+  margin-top: 30px;
+  height: 76.69px;
+}
+.name-blok {
+  text-align: center;
+}
+.name-info-blok {
+  height: 135px;
+  width: 385px;
+  margin-top: 88%;
+  display: flex;
+  flex-direction: column;
+  padding-top: 10px;
+}
+.name-info-blok img {
+  height: 100%;
+}
+
+.invitation-text-blok {
+  margin-top: 100px;
+}
+
+.invitation-text {
+  width: 90%;
+  margin: auto;
+  font-family: "DejaVu Sans";
+  color: #727376;
+  font-size: 12px;
+}
+.invitation-text-blok img {
+  width: 245pt;
+}
+.time-blok {
+  width: 90%;
+  margin: auto;
+  margin-top: 20px;
+}
+.time-blok-items {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+.time-text {
+  width: 100%;
+  text-align: start;
+  padding-left: 10px;
+}
+.two{
+  padding-top: 17px;
+}
+.first {
+  margin-top: 40px;
+}
+.icon-blok img {
+  margin-bottom: -8px;
+}
+.time-text P {
+  width: 95%;
+  margin: auto;
+  font-family: "DejaVu Sans";
+  font-size: 12pt;
+  padding-top: 20px;
+}
+@font-face {
+  font-family: "DejaVu Sans Light";
+  src: url("DejaVuSans-ExtraLight.ttf") format("truetype");
+}
+.time-text span {
+  font-family: "DejaVu Sans Light";
+  font-size: 7pt;
+  padding-top: 0px;
+}
+@font-face {
+  font-family: "DejaVu Sans";
+  src: url("DejaVuSans.ttf.ttf") format("truetype");
+}
+.time {
+  margin-top: 20px;
+  padding-left: 15px;
+  border-left: 2px solid black;
+  font-family: "DejaVu Sans";
+}
+
+.thank-you-blok {
+  width: 90%;
+  margin: auto;
+  margin-top: 40px;
+}
+@font-face {
+  font-family: "FMBF Wien";
+  src: url("FMBF_Wien.ttf") format("truetype");
+}
+.thank-you-blok h1 {
+  font-family: "FMBF Wien";
+  font-weight: 500;
+}
+.title-img,
+.thank-you-blok img {
+  margin-top: 15px;
+  width: 245pt;
+}
+
+
+
